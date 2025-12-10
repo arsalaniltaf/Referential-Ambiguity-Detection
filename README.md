@@ -73,8 +73,8 @@ Install with:
 
 (1) DATA LOADING
     - Script prompts for dataset CSV path.
-    - Automatically detects text column (req, text, content).
-    - Detects label column (ref, label, target).
+    - Automatically detects text column (Requirement).
+    - Detects label column (Referential).
     - Cleans and normalizes data, handles missing values.
 
 (2) FEATURE ENGINEERING
@@ -154,10 +154,10 @@ summary.csv                   → predictions + probabilities
 evaluation_chart.png          → precision/recall/F1 bar chart  
 
 ============================================================
-8. DATASET REFERENCE (ZENODO)
+8. DATASET REFERENCE 
 ============================================================
-https://github.com/mervekantarci/ReqEvalTask2/tree/main
 
+https://github.com/mervekantarci/ReqEvalTask2/tree/main
 ============================================================
 9. NOTES & TIPS
 ============================================================
